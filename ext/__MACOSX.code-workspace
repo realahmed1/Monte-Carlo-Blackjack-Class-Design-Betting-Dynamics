@@ -1,0 +1,16 @@
+{
+  "folders": [
+	{
+		"path": "../../../../OneDrive - Colby College/Desktop/__MACOSX"
+	},
+	{
+		"path": "../../../../OneDrive - Colby College/Desktop/mystery_code"
+	},
+	{
+		"path": ".."
+	}
+],
+  "settings": {
+    "bitoAI.codeCompletion.enableAutoCompletion": false
+  }
+}

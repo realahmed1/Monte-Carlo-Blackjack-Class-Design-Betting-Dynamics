@@ -1,0 +1,19 @@
+﻿# build artifacts
+*.class
+*.log
+/bin/
+/out/
+/target/
+/build/
+
+# IDE/project files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
